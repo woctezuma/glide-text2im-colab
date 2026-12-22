@@ -7,7 +7,11 @@ This repository provides a Colab notebook to produce images conditioned on text 
 -   Run [`text2im.ipynb`][colab-notebook-text2im]
 [![Open In Colab][colab-badge]][colab-notebook-text2im]
 
-Tip: press `<Ctrl+F9>` to run everything.
+Tips:
+-   Press `<Ctrl+F9>` to run everything.
+-   For fastest results, use a GPU runtime (*Runtime → Change runtime type → GPU*); on CPU, generating one sample may take ~20 minutes.
+
+The notebook pins GLIDE to a specific commit for reproducibility. Form fields let you tune the prompt, batch size, guidance scale, upsampling temperature, and random seed. An optional final cell saves the generated images to Google Drive, so they survive a runtime reset.
 
 ## Results
 
@@ -19,7 +23,7 @@ Expected run-time: 2m30s (for the one-time set-up), 1 min (64x64 sampling), 30 s
 
 ---
 
-<img alt="Sample" src="https://github.com/woctezuma/glide-text2im-colab/wiki/img/sample_A.png" height="256"><img alt="Sample" src="https://github.com/woctezuma/glide-text2im-colab/wiki/img/sample_B.png" height="256"><img alt="Sample" src="https://github.com/woctezuma/glide-text2im-colab/wiki/img/sample_C.png" height="256">
+<img alt="Sample" src="assets/sample_A.png" height="256"><img alt="Sample" src="assets/sample_B.png" height="256"><img alt="Sample" src="assets/sample_C.png" height="256">
 
 <sub>
 Several uncurated samples obtained with the same prompt: "a magnificent French rooster singing".
